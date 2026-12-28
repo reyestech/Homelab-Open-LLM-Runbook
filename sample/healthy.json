@@ -1,0 +1,11 @@
+{
+  "proxmox_error": "",
+  "servers": [{ "name": "lab-pve-01", "online": true, "memory_pct": 46 }],
+  "guests": [{ "name": "lab-dns-01", "running": true }, { "name": "lab-test-01", "running": false }],
+  "storage": [
+    { "name": "local on lab-pve-01", "available": true, "used_pct": 31 },
+    { "name": "local-lvm on lab-pve-01", "available": true, "used_pct": 58 }
+  ],
+  "failed_tasks": [],
+  "services": [{ "name": "Pi-hole DNS", "answers": true }]
+}

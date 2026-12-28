@@ -1,0 +1,5 @@
+{
+  "start-container": "Start the stopped container",
+  "rerun-backup": "Run the failed backup again",
+  "review-old-backups": "List old backups so I can choose which to delete"
+}

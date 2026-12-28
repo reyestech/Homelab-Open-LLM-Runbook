@@ -1,0 +1,11 @@
+{
+  "proxmox_error": "",
+  "servers": [{ "name": "lab-pve-01", "online": true, "memory_pct": 52 }],
+  "guests": [{ "name": "lab-dns-01", "running": false }, { "name": "lab-test-01", "running": false }],
+  "storage": [
+    { "name": "local on lab-pve-01", "available": true, "used_pct": 97 },
+    { "name": "local-lvm on lab-pve-01", "available": true, "used_pct": 58 }
+  ],
+  "failed_tasks": [{ "type": "vzdump", "target": "101", "message": "job errors: No space left on device" }],
+  "services": [{ "name": "Pi-hole DNS", "answers": false }]
+}

@@ -1,0 +1,6 @@
+# Keep these off GitHub
+config.json
+.env
+*.pem
+reports/
+__pycache__/

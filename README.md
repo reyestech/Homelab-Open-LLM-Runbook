@@ -25,15 +25,13 @@ Small problems hide in a homelab until something breaks: a failed backup, a full
 ## 🏗️ Layout
 
 ```mermaid
-flowchart LR
-    subgraph S["🖥️ Homelab server"]
-        A["Proxmox and Pi-hole"]
-    end
+flowchart TD
+    S["🖥️ Homelab server<br/>Proxmox and Pi-hole"] --> G
     subgraph G["🧠 AI computer"]
+        direction LR
         C["1. Collect<br/>read-only"] --> R["2. Rules<br/>decide what's wrong"] --> M["3. Open LLM<br/>explains it"]
     end
-    A --> C
-    M --> W["📝 Morning report"] --> H["🙋 I decide"]
+    G --> W["📝 Morning report"] --> H["🙋 I decide"]
 ```
 
 **The rules decide. The model only explains.** A check like "is the drive over 95% full?" gives the same answer every time. A model can be wrong, so it never gets the final say.
